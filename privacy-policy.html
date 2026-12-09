@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Verdant Expense Tracker</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logos/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('verdant_theme');
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
+        <span>Verdant</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrapper">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Effective Date: December 2026 &middot; Verdant Expense Tracker</p>
+
+        <h2>1. Offline-First Architecture</h2>
+        <p>Verdant Expense Tracker is engineered around local-first storage. Your accounts, transactions, categories, budgets, savings goals, bills, and debt records are stored directly on your device inside a local SQLite database.</p>
+
+        <h2>2. Data We Do Not Collect</h2>
+        <ul>
+          <li>No mandatory user account, email login, or phone verification is required to use Verdant.</li>
+          <li>We do not upload, sell, or share your financial ledger or transaction history on external servers.</li>
+        </ul>
+
+        <h2>3. Optional Device Permissions</h2>
+        <ul>
+          <li><strong>Biometric Authentication:</strong> Used locally via Android/iOS system APIs only if you enable Biometric Lock in Settings.</li>
+          <li><strong>Photos / Gallery:</strong> Used only when you choose to attach a receipt image to a transaction.</li>
+        </ul>
+
+        <h2>4. Exports &amp; User Control</h2>
+        <p>You remain in full control of your data. You may export CSV or JSON backups locally or delete your app data anytime from your device.</p>
+
+        <h2>5. Contact</h2>
+        <p>For privacy questions, contact <a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

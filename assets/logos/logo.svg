@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="verdantGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#073B2E"/>
+      <stop offset="55%" stop-color="#126B50"/>
+      <stop offset="100%" stop-color="#51B88A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#verdantGrad)"/>
+  <rect x="16" y="21" width="32" height="24" rx="6" fill="#FFFFFF" fill-opacity="0.16" stroke="#BFE8D7" stroke-width="2.2"/>
+  <path d="M16 27H48" stroke="#BFE8D7" stroke-width="2.2"/>
+  <rect x="35" y="31" width="13" height="8" rx="4" fill="#BFE8D7"/>
+  <circle cx="39" cy="35" r="2" fill="#073B2E"/>
+</svg>

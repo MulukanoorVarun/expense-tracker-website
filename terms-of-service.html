@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Verdant Expense Tracker</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logos/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('verdant_theme');
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
+        <span>Verdant</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrapper">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Terms of Service</h1>
+        <p class="legal-meta">Effective Date: December 2026 &middot; Verdant Expense Tracker</p>
+
+        <h2>1. Personal Finance Tool</h2>
+        <p>Verdant Expense Tracker is a personal record-keeping and budgeting utility. Analytics, savings rates, and summaries are computed strictly from the entries you provide and do not constitute financial, tax, or legal advice.</p>
+
+        <h2>2. Local Backups &amp; Responsibility</h2>
+        <p>Because your data is stored locally on your device, you are encouraged to export periodic JSON or CSV backups before uninstalling the app or switching devices.</p>
+
+        <h2>3. Acceptable Use</h2>
+        <p>You agree to use Verdant in compliance with applicable laws and not to reverse engineer or redistribute proprietary brand assets unlawfully.</p>
+
+        <h2>4. Contact</h2>
+        <p>Questions about these terms may be sent to <a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

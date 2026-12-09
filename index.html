@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verdant — Offline-First Expense Tracker, Budgets &amp; Personal Finance</title>
+  <meta name="description" content="Verdant is a modern, offline-first expense tracker and personal finance companion. Fast single-handed entry, smart budgets, savings goals, bills, debt ledger, and rich analytics with 100% on-device privacy.">
+  <meta name="keywords" content="expense tracker, budget app, personal finance app, offline expense tracker, money manager, savings goals, bill tracker, debt ledger">
+  <meta property="og:title" content="Verdant — Intelligent Personal Finance &amp; Expense Tracker">
+  <meta property="og:description" content="Track every dollar in seconds with fast one-handed entry, smart budgets, and 100% on-device SQLite privacy.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('verdant_theme');
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Verdant Home">
+        <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
+        <span>Verdant</span>
+        <span class="brand-badge">Finance</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#quick-entry">Quick Entry</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <a href="#download" class="btn btn-primary btn-sm btn-nav-cta">Get the App</a>
+        <button type="button" class="mobile-nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Offline-First Personal Finance</span>
+          <h1 class="hero-title">
+            Every dollar, <span class="gradient-text">effortlessly clear.</span>
+          </h1>
+          <p class="hero-desc">
+            Verdant combines fast single-handed expense logging, smart monthly budgets, multi-account tracking, savings goals, bills, and visual analytics — stored privately on your device.
+          </p>
+          <div class="hero-ctas">
+            <a href="#download" class="btn btn-primary btn-lg">Download Verdant</a>
+            <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+          </div>
+          <div class="hero-trust-row">
+            <span class="trust-item"><span class="trust-dot"></span>No Account Required</span>
+            <span class="trust-item"><span class="trust-dot"></span>On-Device SQLite</span>
+            <span class="trust-item"><span class="trust-dot"></span>Light &amp; Dark Themes</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div>
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <img id="hero-mockup-img" src="assets/screenshots/dashboard_light.png" alt="Verdant Expense Tracker Dashboard Screenshot">
+              </div>
+            </div>
+            <div class="screen-toggle-pills" role="group" aria-label="Preview Theme">
+              <button type="button" class="pill-btn active" data-shot="assets/screenshots/dashboard_light.png">Light Mode</button>
+              <button type="button" class="pill-btn" data-shot="assets/screenshots/dashboard_dark.png">Dark Mode</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Complete Financial Toolkit</span>
+          <h2 class="section-title">Everything you need, designed for one hand</h2>
+          <p class="section-subtitle">
+            Built from the ground up with crisp Manrope typography, tabular numerals, and calm emerald clarity across every screen.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="fintech-card">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
+            </div>
+            <h3>Accounts &amp; Transfers</h3>
+            <p>Manage cash wallets, bank accounts, savings vaults, digital wallets, and credit cards with instant transfers and net-worth totals.</p>
+          </article>
+
+          <article class="fintech-card">
+            <div class="card-icon warning">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+            </div>
+            <h3>Smart Monthly Budgets</h3>
+            <p>Set overall or category-specific spending caps with live utilization bars and proactive threshold alerts before you overspend.</p>
+          </article>
+
+          <article class="fintech-card">
+            <div class="card-icon info">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Visual Analytics</h3>
+            <p>Inspect daily, weekly, monthly, yearly, or custom date ranges with category donut charts, savings rates, and prior-period comparisons.</p>
+          </article>
+
+          <article class="fintech-card">
+            <div class="card-icon income">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5Z"/></svg>
+            </div>
+            <h3>Savings Goals</h3>
+            <p>Track target amounts, target dates, and partial contributions with motivating progress indicators and contribution history.</p>
+          </article>
+
+          <article class="fintech-card">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Bills &amp; Financial Calendar</h3>
+            <p>Schedule recurring bills, mark payments with one tap, and inspect daily income and expense activity on a clean monthly calendar.</p>
+          </article>
+
+          <article class="fintech-card">
+            <div class="card-icon expense">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Debt Ledger</h3>
+            <p>Keep clear records of money lent and borrowed, track remaining balances, and log partial repayments until settled.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quick-entry">
+      <div class="container">
+        <div class="demo-split">
+          <div>
+            <span class="section-tag">Single-Handed UX</span>
+            <h2 class="section-title">Log any transaction in three taps</h2>
+            <p class="section-subtitle" style="margin-bottom: 20px;">
+              Primary actions sit naturally within thumb reach. Switch seamlessly between Expense, Income, and Transfer, tap your amount on the built-in keypad, attach a receipt if needed, and save.
+            </p>
+            <div class="hero-trust-row">
+              <span class="trust-item"><span class="trust-dot"></span>Built-in Numeric Keypad</span>
+              <span class="trust-item"><span class="trust-dot"></span>Receipt Photos</span>
+              <span class="trust-item"><span class="trust-dot"></span>Hide Balance Mode</span>
+            </div>
+          </div>
+
+          <div class="keypad-demo" aria-label="Interactive Quick Entry Demo">
+            <div class="demo-type-tabs">
+              <button type="button" class="pill-btn active" data-demo-type="expense">Expense</button>
+              <button type="button" class="pill-btn" data-demo-type="income">Income</button>
+            </div>
+            <div class="demo-amount-box" id="demo-amount-box">
+              <div style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; opacity: 0.8;">AMOUNT</div>
+              <div class="demo-amount-val tabular" id="demo-amount-val">$24.50</div>
+            </div>
+            <div class="demo-keypad-grid">
+              <button type="button" class="key-btn tabular" data-key="1">1</button>
+              <button type="button" class="key-btn tabular" data-key="2">2</button>
+              <button type="button" class="key-btn tabular" data-key="3">3</button>
+              <button type="button" class="key-btn tabular" data-key="4">4</button>
+              <button type="button" class="key-btn tabular" data-key="5">5</button>
+              <button type="button" class="key-btn tabular" data-key="6">6</button>
+              <button type="button" class="key-btn tabular" data-key="7">7</button>
+              <button type="button" class="key-btn tabular" data-key="8">8</button>
+              <button type="button" class="key-btn tabular" data-key="9">9</button>
+              <button type="button" class="key-btn tabular" data-key=".">.</button>
+              <button type="button" class="key-btn tabular" data-key="0">0</button>
+              <button type="button" class="key-btn" data-key="back" aria-label="Backspace">&#9003;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <span class="hero-eyebrow" style="background: rgba(255,255,255,0.14); color: #BFE8D7;">Privacy-First Architecture</span>
+            <h2 class="section-title" style="color: #FFFFFF;">Your money stays on your phone.</h2>
+            <p style="color: #BFE8D7; font-size: 16px;">
+              Verdant runs on a local SQLite database with zero mandatory sign-up. Lock your app with biometrics or a 4-digit PIN, and export your own CSV or JSON backups whenever you want.
+            </p>
+          </div>
+          <div class="privacy-pills">
+            <div class="privacy-pill">100% Local SQLite Storage</div>
+            <div class="privacy-pill">Biometric &amp; 4-Digit PIN</div>
+            <div class="privacy-pill">One-Tap CSV &amp; JSON Export</div>
+            <div class="privacy-pill">No Mandatory Cloud Account</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Does Verdant work completely offline?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. All accounts, transactions, budgets, savings goals, bills, and debt records are stored locally in an on-device SQLite database so every core feature works without internet access.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I export or back up my financial data?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. From Settings you can export spreadsheet-ready CSV files or create a complete JSON backup at any time.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Does it support multiple currencies and Dark Mode?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Verdant supports USD, INR, EUR, GBP, AED, SGD, AUD, and JPY, along with System, Light, and deep forest-green Dark themes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Take calm control of your finances.</h2>
+          <p>Fast single-handed tracking, smart budgets, and complete on-device privacy in one modern app.</p>
+          <div class="cta-actions">
+            <a href="#hero" class="btn btn-white btn-lg">Coming Soon on Google Play</a>
+            <a href="privacy-policy.html" class="btn btn-outline-light btn-lg">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-link" style="margin-bottom: 12px;">
+            <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
+            <span>Verdant</span>
+          </a>
+          <p style="font-size: 14px; color: var(--color-text-secondary); max-width: 280px;">
+            Offline-first expense tracker, budget planner, and personal finance companion built for privacy and speed.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#quick-entry">Quick Entry</a></li>
+            <li><a href="#privacy">Security &amp; Privacy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Verdant Expense Tracker. All rights reserved.</span>
+        <span>Built with Flutter &amp; On-Device SQLite</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>
