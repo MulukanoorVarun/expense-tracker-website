@@ -412,18 +412,26 @@ a {
 .phone-frame {
   position: relative;
   z-index: 1;
-  width: 312px;
-  padding: 12px;
-  border-radius: 40px;
+  width: 282px;
+  padding: 10px;
+  border-radius: 36px;
   background: linear-gradient(160deg, #0E4D3B 0%, #073B2E 100%);
-  border: 2px solid rgba(191, 232, 215, 0.28);
-  box-shadow: 0 32px 68px -18px var(--color-shadow-hover);
+  border: 2px solid rgba(191, 232, 215, 0.30);
+  box-shadow: 0 28px 58px -16px var(--color-shadow-hover);
 }
 
 .phone-screen {
-  border-radius: 29px;
+  border-radius: 26px;
   overflow: hidden;
+  aspect-ratio: 412 / 860;
   background: var(--color-bg);
+}
+
+.phone-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .float-badge {
