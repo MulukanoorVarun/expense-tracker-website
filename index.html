@@ -35,10 +35,10 @@
       <nav aria-label="Primary Navigation">
         <ul class="nav-links" id="primary-nav">
           <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">How It Works</a></li>
           <li><a href="#quick-entry">Quick Entry</a></li>
           <li><a href="#privacy">Privacy</a></li>
           <li><a href="#faq">FAQ</a></li>
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
         </ul>
       </nav>
 
@@ -59,7 +59,7 @@
   <main>
     <section class="hero-section" id="hero">
       <div class="container hero-grid">
-        <div>
+        <div class="reveal is-visible">
           <span class="hero-eyebrow">Offline-First Personal Finance</span>
           <h1 class="hero-title">
             Every dollar, <span class="gradient-text">effortlessly clear.</span>
@@ -69,7 +69,7 @@
           </p>
           <div class="hero-ctas">
             <a href="#download" class="btn btn-primary btn-lg">Download Verdant</a>
-            <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+            <a href="#quick-entry" class="btn btn-secondary btn-lg">Try Quick Entry</a>
           </div>
           <div class="hero-trust-row">
             <span class="trust-item"><span class="trust-dot"></span>No Account Required</span>
@@ -78,13 +78,32 @@
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div>
+        <div class="hero-visual reveal is-visible">
+          <div class="phone-stage">
+            <div class="phone-glow"></div>
+
+            <div class="float-badge float-badge-top" aria-hidden="true">
+              <span class="float-dot">+18%</span>
+              <div>
+                <div style="font-size: 12px; font-weight: 800;">Net Savings</div>
+                <div style="font-size: 11px; color: var(--color-text-secondary);">On track this month</div>
+              </div>
+            </div>
+
             <div class="phone-frame">
               <div class="phone-screen">
                 <img id="hero-mockup-img" src="assets/screenshots/dashboard_light.png" alt="Verdant Expense Tracker Dashboard Screenshot">
               </div>
             </div>
+
+            <div class="float-badge float-badge-bottom" aria-hidden="true">
+              <span class="float-dot" style="background: var(--color-accent-soft); color: var(--brand-primary);">64%</span>
+              <div>
+                <div style="font-size: 12px; font-weight: 800;">Monthly Budget</div>
+                <div style="font-size: 11px; color: var(--color-text-secondary);">Healthy pace</div>
+              </div>
+            </div>
+
             <div class="screen-toggle-pills" role="group" aria-label="Preview Theme">
               <button type="button" class="pill-btn active" data-shot="assets/screenshots/dashboard_light.png">Light Mode</button>
               <button type="button" class="pill-btn" data-shot="assets/screenshots/dashboard_dark.png">Dark Mode</button>
@@ -96,40 +115,47 @@
 
     <section class="section" id="features">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <span class="section-tag">Complete Financial Toolkit</span>
           <h2 class="section-title">Everything you need, designed for one hand</h2>
           <p class="section-subtitle">
-            Built from the ground up with crisp Manrope typography, tabular numerals, and calm emerald clarity across every screen.
+            Crafted with crisp Manrope typography, tabular numerals, and calm emerald clarity across every screen.
           </p>
         </div>
 
         <div class="bento-grid">
-          <article class="fintech-card">
+          <article class="fintech-card bento-wide reveal">
+            <div>
+              <div class="card-icon warning">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+              </div>
+              <h3>Smart Budgets &amp; Visual Analytics</h3>
+              <p>Set overall or category-level monthly caps with live utilization bars, threshold alerts, category donut breakdowns, savings rates, and prior-period comparisons.</p>
+            </div>
+            <div class="mini-budget-widget">
+              <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:700;">
+                <span>Monthly Budget</span>
+                <span class="tabular" style="color: var(--color-income);">$1,280 / $2,000</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 64%;"></div>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:12px; color: var(--color-text-secondary);">
+                <span>64% utilized</span>
+                <span class="tabular">$720 remaining</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="fintech-card reveal">
             <div class="card-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
             </div>
             <h3>Accounts &amp; Transfers</h3>
-            <p>Manage cash wallets, bank accounts, savings vaults, digital wallets, and credit cards with instant transfers and net-worth totals.</p>
+            <p>Manage cash, bank accounts, savings vaults, wallets, and credit cards with instant transfers and net-worth totals.</p>
           </article>
 
-          <article class="fintech-card">
-            <div class="card-icon warning">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
-            </div>
-            <h3>Smart Monthly Budgets</h3>
-            <p>Set overall or category-specific spending caps with live utilization bars and proactive threshold alerts before you overspend.</p>
-          </article>
-
-          <article class="fintech-card">
-            <div class="card-icon info">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-            </div>
-            <h3>Visual Analytics</h3>
-            <p>Inspect daily, weekly, monthly, yearly, or custom date ranges with category donut charts, savings rates, and prior-period comparisons.</p>
-          </article>
-
-          <article class="fintech-card">
+          <article class="fintech-card reveal">
             <div class="card-icon income">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5Z"/></svg>
             </div>
@@ -137,15 +163,15 @@
             <p>Track target amounts, target dates, and partial contributions with motivating progress indicators and contribution history.</p>
           </article>
 
-          <article class="fintech-card">
-            <div class="card-icon">
+          <article class="fintech-card reveal">
+            <div class="card-icon info">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             </div>
             <h3>Bills &amp; Financial Calendar</h3>
             <p>Schedule recurring bills, mark payments with one tap, and inspect daily income and expense activity on a clean monthly calendar.</p>
           </article>
 
-          <article class="fintech-card">
+          <article class="fintech-card reveal">
             <div class="card-icon expense">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
@@ -156,14 +182,41 @@
       </div>
     </section>
 
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Calm Daily Habit</span>
+          <h2 class="section-title">How Verdant keeps your money organized</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="fintech-card reveal">
+            <span class="step-num">1</span>
+            <h3>Log in seconds</h3>
+            <p>Tap the centered + button within thumb reach, punch in the amount on the built-in keypad, and pick a category.</p>
+          </div>
+          <div class="fintech-card reveal">
+            <span class="step-num">2</span>
+            <h3>Stay ahead of budgets</h3>
+            <p>See live monthly budget utilization, upcoming bills, and savings goal progress on your home dashboard.</p>
+          </div>
+          <div class="fintech-card reveal">
+            <span class="step-num">3</span>
+            <h3>Own your data</h3>
+            <p>Protect access with biometrics or a 4-digit PIN and export clean CSV or JSON backups anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="quick-entry">
       <div class="container">
-        <div class="demo-split">
+        <div class="demo-split reveal">
           <div>
-            <span class="section-tag">Single-Handed UX</span>
-            <h2 class="section-title">Log any transaction in three taps</h2>
-            <p class="section-subtitle" style="margin-bottom: 20px;">
-              Primary actions sit naturally within thumb reach. Switch seamlessly between Expense, Income, and Transfer, tap your amount on the built-in keypad, attach a receipt if needed, and save.
+            <span class="section-tag">Interactive Preview</span>
+            <h2 class="section-title">Try the single-handed quick entry</h2>
+            <p class="section-subtitle" style="margin-bottom: 22px;">
+              Switch between Expense, Income, and Transfer, pick a category, tap an amount on the numeric keypad, and save — right in natural thumb reach.
             </p>
             <div class="hero-trust-row">
               <span class="trust-item"><span class="trust-dot"></span>Built-in Numeric Keypad</span>
@@ -176,10 +229,17 @@
             <div class="demo-type-tabs">
               <button type="button" class="pill-btn active" data-demo-type="expense">Expense</button>
               <button type="button" class="pill-btn" data-demo-type="income">Income</button>
+              <button type="button" class="pill-btn" data-demo-type="transfer">Transfer</button>
             </div>
             <div class="demo-amount-box" id="demo-amount-box">
               <div style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; opacity: 0.8;">AMOUNT</div>
               <div class="demo-amount-val tabular" id="demo-amount-val">$24.50</div>
+            </div>
+            <div class="demo-cats" role="group" aria-label="Sample Categories">
+              <button type="button" class="pill-btn active" data-demo-cat="Food & Dining">Food</button>
+              <button type="button" class="pill-btn" data-demo-cat="Groceries">Groceries</button>
+              <button type="button" class="pill-btn" data-demo-cat="Transport">Transport</button>
+              <button type="button" class="pill-btn" data-demo-cat="Salary">Salary</button>
             </div>
             <div class="demo-keypad-grid">
               <button type="button" class="key-btn tabular" data-key="1">1</button>
@@ -195,6 +255,8 @@
               <button type="button" class="key-btn tabular" data-key="0">0</button>
               <button type="button" class="key-btn" data-key="back" aria-label="Backspace">&#9003;</button>
             </div>
+            <button type="button" class="btn btn-primary" id="demo-save-btn" style="width: 100%;">Save Transaction</button>
+            <div class="demo-feedback" id="demo-feedback" aria-live="polite"></div>
           </div>
         </div>
       </div>
@@ -202,9 +264,9 @@
 
     <section class="section" id="privacy">
       <div class="container">
-        <div class="privacy-banner">
+        <div class="privacy-banner reveal">
           <div>
-            <span class="hero-eyebrow" style="background: rgba(255,255,255,0.14); color: #BFE8D7;">Privacy-First Architecture</span>
+            <span class="hero-eyebrow" style="background: rgba(255,255,255,0.14); color: #BFE8D7; border-color: rgba(255,255,255,0.22);">Privacy-First Architecture</span>
             <h2 class="section-title" style="color: #FFFFFF;">Your money stays on your phone.</h2>
             <p style="color: #BFE8D7; font-size: 16px;">
               Verdant runs on a local SQLite database with zero mandatory sign-up. Lock your app with biometrics or a 4-digit PIN, and export your own CSV or JSON backups whenever you want.
@@ -222,11 +284,11 @@
 
     <section class="section" id="faq">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <span class="section-tag">FAQ</span>
           <h2 class="section-title">Frequently asked questions</h2>
         </div>
-        <div class="faq-list">
+        <div class="faq-list reveal">
           <div class="faq-item active">
             <button type="button" class="faq-question" aria-expanded="true">
               <span>Does Verdant work completely offline?</span>
@@ -260,7 +322,7 @@
 
     <section class="section" id="download">
       <div class="container">
-        <div class="cta-banner">
+        <div class="cta-banner reveal">
           <h2>Take calm control of your finances.</h2>
           <p>Fast single-handed tracking, smart budgets, and complete on-device privacy in one modern app.</p>
           <div class="cta-actions">
@@ -288,6 +350,7 @@
           <h4>Product</h4>
           <ul>
             <li><a href="#features">Features</a></li>
+            <li><a href="#workflow">How It Works</a></li>
             <li><a href="#quick-entry">Quick Entry</a></li>
             <li><a href="#privacy">Security &amp; Privacy</a></li>
           </ul>

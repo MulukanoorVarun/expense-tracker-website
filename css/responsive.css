@@ -2,14 +2,30 @@
    VERDANT EXPENSE TRACKER — RESPONSIVE BREAKPOINTS
    ========================================================================== */
 
+@media (max-width: 1060px) {
+  .float-badge-top {
+    right: -12px;
+  }
+
+  .float-badge-bottom {
+    left: -12px;
+  }
+}
+
 @media (max-width: 980px) {
   .hero-grid,
   .demo-split,
-  .privacy-banner {
+  .privacy-banner,
+  .bento-wide {
     grid-template-columns: 1fr;
   }
 
-  .bento-grid {
+  .bento-wide {
+    grid-column: span 1;
+  }
+
+  .bento-grid,
+  .steps-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -22,7 +38,7 @@
   .nav-links {
     display: none;
     position: absolute;
-    top: 74px;
+    top: 76px;
     left: 0;
     right: 0;
     background: var(--color-surface);
@@ -31,6 +47,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
+    box-shadow: 0 18px 36px -14px var(--color-shadow);
   }
 
   .nav-links.open {
@@ -46,16 +63,25 @@
   }
 
   .hero-section {
-    padding: 40px 0 56px;
+    padding: 44px 0 60px;
   }
 
   .section {
-    padding: 56px 0;
+    padding: 60px 0;
+  }
+
+  .float-badge {
+    display: none;
   }
 }
 
 @media (max-width: 580px) {
+  .container {
+    padding: 0 18px;
+  }
+
   .bento-grid,
+  .steps-grid,
   .privacy-pills,
   .footer-grid {
     grid-template-columns: 1fr;

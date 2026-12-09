@@ -38,6 +38,25 @@
       });
     });
 
+    // Scroll reveal animations
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
     // Hero screenshot light/dark switcher
     const heroImg = document.getElementById('hero-mockup-img');
     document.querySelectorAll('[data-shot]').forEach(btn => {
@@ -50,8 +69,12 @@
 
     // Interactive Quick-Entry keypad demo
     let rawAmount = '24.50';
+    let demoType = 'expense';
+    let demoCategory = 'Food & Dining';
     const amountEl = document.getElementById('demo-amount-val');
     const amountBox = document.getElementById('demo-amount-box');
+    const feedbackEl = document.getElementById('demo-feedback');
+    const saveBtn = document.getElementById('demo-save-btn');
 
     function renderAmount() {
       if (amountEl) amountEl.textContent = '$' + rawAmount;
@@ -61,8 +84,21 @@
       tab.addEventListener('click', () => {
         document.querySelectorAll('[data-demo-type]').forEach(t => t.classList.remove('active'));
         tab.classList.add('active');
-        const isIncome = tab.getAttribute('data-demo-type') === 'income';
-        if (amountBox) amountBox.classList.toggle('income', isIncome);
+        demoType = tab.getAttribute('data-demo-type');
+        if (amountBox) {
+          amountBox.classList.remove('income', 'transfer');
+          if (demoType === 'income' || demoType === 'transfer') {
+            amountBox.classList.add(demoType);
+          }
+        }
+      });
+    });
+
+    document.querySelectorAll('[data-demo-cat]').forEach(catBtn => {
+      catBtn.addEventListener('click', () => {
+        document.querySelectorAll('[data-demo-cat]').forEach(c => c.classList.remove('active'));
+        catBtn.classList.add('active');
+        demoCategory = catBtn.getAttribute('data-demo-cat');
       });
     });
 
@@ -80,6 +116,15 @@
         renderAmount();
       });
     });
+
+    if (saveBtn && feedbackEl) {
+      saveBtn.addEventListener('click', () => {
+        const label = demoType === 'transfer'
+          ? 'Transferred $' + rawAmount + ' between accounts'
+          : 'Saved $' + rawAmount + ' ' + demoType + ' (' + demoCategory + ')';
+        feedbackEl.textContent = label;
+      });
+    }
 
     // FAQ accordion
     document.querySelectorAll('.faq-item').forEach(item => {
