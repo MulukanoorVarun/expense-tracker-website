@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const THEME_KEY = 'verdant_theme';
+  const THEME_KEY = 'spendwise_theme';
   const root = document.documentElement;
 
   function getTheme() {

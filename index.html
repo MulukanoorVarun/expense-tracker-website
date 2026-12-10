@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Verdant — Offline-First Expense Tracker, Budgets &amp; Personal Finance</title>
-  <meta name="description" content="Verdant is a modern, offline-first expense tracker and personal finance companion. Fast single-handed entry, smart budgets, savings goals, bills, debt ledger, and rich analytics with 100% on-device privacy.">
-  <meta name="keywords" content="expense tracker, budget app, personal finance app, offline expense tracker, money manager, savings goals, bill tracker, debt ledger">
-  <meta property="og:title" content="Verdant — Intelligent Personal Finance &amp; Expense Tracker">
-  <meta property="og:description" content="Track every dollar in seconds with fast one-handed entry, smart budgets, and 100% on-device SQLite privacy.">
+  <title>SpendWise — Spend better. Save smarter.</title>
+  <meta name="description" content="SpendWise is a modern, offline-first expense tracker and personal finance companion. Spend better. Save smarter. Fast single-handed entry, smart budgets, savings goals, bills, debt ledger, and rich analytics with 100% on-device privacy.">
+  <meta name="keywords" content="SpendWise, expense tracker, budget app, personal finance app, offline expense tracker, money manager, savings goals, bill tracker, debt ledger">
+  <meta property="og:title" content="SpendWise — Spend better. Save smarter.">
+  <meta property="og:description" content="Spend better. Save smarter. Track every dollar in seconds with fast one-handed entry, smart budgets, and 100% on-device SQLite privacy.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="assets/logos/logo.svg">
+  <link rel="icon" type="image/png" href="assets/logos/app_icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
     (function () {
-      var saved = localStorage.getItem('verdant_theme');
+      var saved = localStorage.getItem('spendwise_theme');
       var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
       if (dark) document.documentElement.setAttribute('data-theme', 'dark');
     })();
@@ -26,9 +26,9 @@
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="index.html" class="brand-link" aria-label="Verdant Home">
-        <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
-        <span>Verdant</span>
+      <a href="index.html" class="brand-link" aria-label="SpendWise Home">
+        <img src="assets/logos/app_icon.png" alt="SpendWise Logo" class="brand-icon">
+        <span>SpendWise</span>
         <span class="brand-badge">Finance</span>
       </a>
 
@@ -60,15 +60,15 @@
     <section class="hero-section" id="hero">
       <div class="container hero-grid">
         <div class="reveal is-visible">
-          <span class="hero-eyebrow">Offline-First Personal Finance</span>
+          <span class="hero-eyebrow">Spend better. Save smarter.</span>
           <h1 class="hero-title">
             Every dollar, <span class="gradient-text">effortlessly clear.</span>
           </h1>
           <p class="hero-desc">
-            Verdant combines fast single-handed expense logging, smart monthly budgets, multi-account tracking, savings goals, bills, and visual analytics — stored privately on your device.
+            SpendWise combines fast single-handed expense logging, smart monthly budgets, multi-account tracking, savings goals, bills, and visual analytics — stored privately on your device.
           </p>
           <div class="hero-ctas">
-            <a href="#download" class="btn btn-primary btn-lg">Download Verdant</a>
+            <a href="#download" class="btn btn-primary btn-lg">Download SpendWise</a>
             <a href="#quick-entry" class="btn btn-secondary btn-lg">Try Quick Entry</a>
           </div>
           <div class="hero-trust-row">
@@ -92,7 +92,7 @@
 
             <div class="phone-frame">
               <div class="phone-screen">
-                <img id="hero-mockup-img" src="assets/screenshots/dashboard_light.png" alt="Verdant Expense Tracker Dashboard Screenshot">
+                <img id="hero-mockup-img" src="assets/screenshots/dashboard_light.png" alt="SpendWise Expense Tracker Dashboard Screenshot">
               </div>
             </div>
 
@@ -186,7 +186,7 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-tag">Calm Daily Habit</span>
-          <h2 class="section-title">How Verdant keeps your money organized</h2>
+          <h2 class="section-title">How SpendWise keeps your money organized</h2>
         </div>
 
         <div class="steps-grid">
@@ -269,7 +269,7 @@
             <span class="hero-eyebrow" style="background: rgba(255,255,255,0.14); color: #BFE8D7; border-color: rgba(255,255,255,0.22);">Privacy-First Architecture</span>
             <h2 class="section-title" style="color: #FFFFFF;">Your money stays on your phone.</h2>
             <p style="color: #BFE8D7; font-size: 16px;">
-              Verdant runs on a local SQLite database with zero mandatory sign-up. Lock your app with biometrics or a 4-digit PIN, and export your own CSV or JSON backups whenever you want.
+              SpendWise runs on a local SQLite database with zero mandatory sign-up. Lock your app with biometrics or a 4-digit PIN, and export your own CSV or JSON backups whenever you want.
             </p>
           </div>
           <div class="privacy-pills">
@@ -291,7 +291,7 @@
         <div class="faq-list reveal">
           <div class="faq-item active">
             <button type="button" class="faq-question" aria-expanded="true">
-              <span>Does Verdant work completely offline?</span>
+              <span>Does SpendWise work completely offline?</span>
               <span>+</span>
             </button>
             <div class="faq-answer">
@@ -313,7 +313,7 @@
               <span>+</span>
             </button>
             <div class="faq-answer">
-              <p>Yes. Verdant supports USD, INR, EUR, GBP, AED, SGD, AUD, and JPY, along with System, Light, and deep forest-green Dark themes.</p>
+              <p>Yes. SpendWise supports USD, INR, EUR, GBP, AED, SGD, AUD, and JPY, along with System, Light, and deep forest-green Dark themes.</p>
             </div>
           </div>
         </div>
@@ -339,11 +339,11 @@
       <div class="footer-grid">
         <div class="footer-col">
           <a href="index.html" class="brand-link" style="margin-bottom: 12px;">
-            <img src="assets/logos/logo.svg" alt="Verdant Logo" class="brand-icon">
-            <span>Verdant</span>
+            <img src="assets/logos/app_icon.png" alt="SpendWise Logo" class="brand-icon">
+            <span>SpendWise</span>
           </a>
           <p style="font-size: 14px; color: var(--color-text-secondary); max-width: 280px;">
-            Offline-first expense tracker, budget planner, and personal finance companion built for privacy and speed.
+            Spend better. Save smarter. Offline-first expense tracker and budget planner built for privacy and speed.
           </p>
         </div>
         <div class="footer-col">
@@ -371,7 +371,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Verdant Expense Tracker. All rights reserved.</span>
+        <span>&copy; 2026 SpendWise. All rights reserved.</span>
         <span>Built with Flutter &amp; On-Device SQLite</span>
       </div>
     </div>
