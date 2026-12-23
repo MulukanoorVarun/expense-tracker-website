@@ -2,6 +2,9 @@
    VERDANT EXPENSE TRACKER — LEGAL PAGES (PRIVACY & TERMS)
    ========================================================================== */
 
+:root { --legal-link: var(--brand-primary); }
+[data-theme="dark"] { --legal-link: var(--brand-accent); }
+
 .legal-wrapper {
   padding: 56px 0 72px;
 }
@@ -49,8 +52,197 @@
   margin-bottom: 14px;
 }
 
+.legal-card ol {
+  padding-left: 22px;
+  margin-bottom: 14px;
+}
+
+.legal-card ol li {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.legal-card h2[id],
+.legal-card [id] {
+  scroll-margin-top: 90px;
+}
+
+.legal-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.legal-card strong {
+  color: var(--color-text-primary);
+}
+
+.legal-card code {
+  font-size: 12.5px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--color-surface-secondary);
+  border: 1px solid var(--color-border);
+  word-break: break-all;
+}
+
+.legal-card a {
+  color: var(--legal-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Short-version summary box */
+.legal-summary {
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--legal-link);
+  border-radius: var(--radius-md);
+  padding: 18px 22px 8px;
+  margin-bottom: 24px;
+  background: var(--color-surface-secondary);
+}
+
+.legal-summary h2 {
+  margin-top: 0 !important;
+  font-size: 17px !important;
+}
+
+/* Table of contents */
+.legal-toc {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px 22px 6px;
+  margin-bottom: 10px;
+}
+
+.legal-toc h2 {
+  margin-top: 0 !important;
+  font-size: 15px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.legal-toc ol {
+  columns: 2;
+  column-gap: 28px;
+}
+
+.legal-toc li {
+  margin-bottom: 4px !important;
+  break-inside: avoid;
+}
+
+/* Data tables */
+.legal-table-wrap {
+  overflow-x: auto;
+  margin: 6px 0 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 560px;
+}
+
+.legal-table th,
+.legal-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.legal-table th {
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-primary);
+  background: var(--color-surface-secondary);
+}
+
+.legal-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Contact page */
+.contact-primary {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin-bottom: 10px;
+  background: var(--color-surface-secondary);
+}
+
+.contact-label {
+  font-size: 12.5px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px !important;
+}
+
+.legal-card .contact-email {
+  display: inline-block;
+  font-size: clamp(1.1rem, 2.6vw, 1.45rem);
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 10px;
+  word-break: break-all;
+}
+
+.contact-hint {
+  font-size: 14px !important;
+  margin-bottom: 0 !important;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.contact-tile {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+}
+
+.contact-tile p {
+  font-size: 14px !important;
+}
+
+.contact-tile a {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Footer on legal pages */
+.legal-footer .footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.legal-footer-links a {
+  color: inherit;
+}
+
 @media (max-width: 600px) {
   .legal-card {
     padding: 24px;
+  }
+
+  .legal-toc ol {
+    columns: 1;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
   }
 }

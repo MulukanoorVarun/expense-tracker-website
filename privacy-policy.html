@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — SpendWise</title>
+  <meta name="description" content="How the SpendWise expense tracker app handles your data: financial records stay on your device; advertising is provided by Google AdMob with your consent.">
+  <link rel="canonical" href="https://mulukanoorvarun.github.io/expense-tracker-website/privacy-policy.html">
   <link rel="icon" type="image/png" href="assets/logos/app_icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,31 +39,183 @@
     <div class="container">
       <article class="legal-card">
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Effective Date: December 2026 &middot; SpendWise</p>
+        <p class="legal-meta">Effective date: 23 December 2026 &middot; Last updated: 23 December 2026 &middot; Applies to the SpendWise Android app (package <code>com.spendwise.expense.budget.tracker</code>)</p>
 
-        <h2>1. Offline-First Architecture</h2>
-        <p>SpendWise is engineered around local-first storage. Your accounts, transactions, categories, budgets, savings goals, bills, and debt records are stored directly on your device inside a local SQLite database.</p>
+        <div class="legal-summary">
+          <h2>The short version</h2>
+          <ul>
+            <li><strong>Your financial data stays on your phone.</strong> Transactions, budgets, goals, bills, accounts, debts, receipts and notes are stored only on your device. We do not run servers that receive them, and we never sell them.</li>
+            <li><strong>No account is required.</strong> We do not ask for your name, email address or phone number to use the app.</li>
+            <li><strong>Free version shows ads from Google AdMob.</strong> AdMob collects device identifiers and usage data to show and measure ads. Where the law requires it, we ask for your consent first, and you can change your choice at any time.</li>
+            <li><strong>Payments are handled by Google Play.</strong> We never see your card or bank details.</li>
+            <li><strong>You are in control.</strong> Uninstalling the app or clearing its data permanently deletes everything stored by SpendWise on your device.</li>
+          </ul>
+        </div>
 
-        <h2>2. Data We Do Not Collect</h2>
+        <nav class="legal-toc" aria-label="Contents">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#who-we-are">Who we are</a></li>
+            <li><a href="#on-device">Data stored only on your device</a></li>
+            <li><a href="#third-parties">Data processed by third-party services</a></li>
+            <li><a href="#permissions">Device permissions and why we use them</a></li>
+            <li><a href="#auto-logger">Auto-Logger (notification access)</a></li>
+            <li><a href="#ads">Advertising and your choices</a></li>
+            <li><a href="#not-collected">What we do not do</a></li>
+            <li><a href="#retention">Data retention and deletion</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#rights">Your rights</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#contact">Contact us</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="who-we-are">1. Who we are</h2>
+        <p>SpendWise (&ldquo;the App&rdquo;) is a personal expense tracker and budget planner published on Google Play by the SpendWise developer (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;). This Privacy Policy explains what information the App handles, why, and the choices you have. It applies to the App and to this website.</p>
+        <p>By using the App you agree to this policy. If you do not agree, please do not use the App.</p>
+
+        <h2 id="on-device">2. Data stored only on your device</h2>
+        <p>The following information is created by you and stored <strong>locally on your device</strong> in the App&rsquo;s private storage. It is not transmitted to us or to any server operated by us:</p>
         <ul>
-          <li>No mandatory user account, email login, or phone verification is required to use SpendWise.</li>
-          <li>We do not upload, sell, or share your financial ledger or transaction history on external servers.</li>
+          <li><strong>Financial records:</strong> transactions, amounts, categories, notes, accounts and wallets, budgets, savings goals, bills and reminders, debts, recurring entries and bill splits.</li>
+          <li><strong>Receipt images and scanned text:</strong> photos you take or pick for receipt scanning. Text recognition runs <strong>on your device</strong> using Google ML Kit; the image is not uploaded.</li>
+          <li><strong>App settings and preferences:</strong> currency, theme, notification choices, and app usage counters (for example, how many receipt scans you used today).</li>
+          <li><strong>App lock PIN:</strong> stored in Android&rsquo;s encrypted secure storage. Biometric checks are performed by the Android system; the App never receives your fingerprint or face data.</li>
+          <li><strong>Subscription status:</strong> a cached record of whether SpendWise Pro is active, stored in encrypted secure storage so the App works offline.</li>
+          <li><strong>Ad performance counters:</strong> simple on-device counts (for example, how many ads were shown). These stay on your device and are not sent to us.</li>
+        </ul>
+        <p><strong>Backups and exports.</strong> When you export a CSV, JSON or PDF file or create a backup file, the App creates the file on your device and hands it to the location or app you choose (for example, your Downloads folder, Google Drive or a messaging app). Once you share or save it, that file is governed by the privacy terms of the place you chose. Backup files are <strong>not encrypted</strong> and contain your full history, so keep them somewhere only you can access.</p>
+
+        <h2 id="third-parties">3. Data processed by third-party services</h2>
+        <p>The App uses a small number of services provided by Google. These services may collect information directly from your device under their own privacy policies:</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google AdMob</strong> and the <strong>User Messaging Platform</strong> (free version only)</td>
+                <td>Showing, limiting and measuring ads; asking for and storing your ad consent choice; fraud prevention</td>
+                <td>Advertising ID, IP address (which can indicate approximate location), device model and OS version, app version, ad interactions (views and taps), crash and diagnostics data related to ads, and your consent choice</td>
+              </tr>
+              <tr>
+                <td><strong>Google Play Billing</strong></td>
+                <td>Processing SpendWise Pro subscriptions and restoring purchases</td>
+                <td>Purchase records and tokens. Payment details are handled entirely by Google; we never receive them</td>
+              </tr>
+              <tr>
+                <td><strong>Google Play In-App Review and In-App Updates</strong></td>
+                <td>Letting you rate the App and install updates without leaving it</td>
+                <td>Handled by the Google Play Store app under your Google account</td>
+              </tr>
+              <tr>
+                <td><strong>Your device&rsquo;s speech recognition service</strong> (only if you use voice entry)</td>
+                <td>Turning a spoken expense such as &ldquo;250 for lunch&rdquo; into text</td>
+                <td>Audio of what you say while the microphone button is active. Depending on your device settings, the speech service (for example, Google) may process it on the device or on its servers</td>
+              </tr>
+              <tr>
+                <td><strong>Google ML Kit Text Recognition</strong></td>
+                <td>Reading amounts and dates from receipt photos</td>
+                <td>Runs on your device. Google may collect limited, anonymous usage and performance metrics about the ML Kit library</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> &middot; <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a> &middot; <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob and user data</a>.</p>
+        <p>We do not share your financial records with any of these services.</p>
+
+        <h2 id="permissions">4. Device permissions and why we use them</h2>
+        <p>The App asks only for permissions it needs. Optional permissions are requested at the moment you use the related feature, and you can turn them off at any time in Android Settings.</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr><th>Permission</th><th>Why it is used</th><th>Required?</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Internet and network state</td><td>Loading ads, checking subscription status, and in-app updates. Your financial data is not sent over the internet</td><td>Yes</td></tr>
+              <tr><td>Camera / photos (system picker)</td><td>Taking or choosing a receipt photo to scan</td><td>Optional</td></tr>
+              <tr><td>Microphone</td><td>Voice expense entry, only while you hold or tap the microphone button</td><td>Optional</td></tr>
+              <tr><td>Notifications</td><td>Bill reminders, budget alerts and recurring-entry reminders</td><td>Optional</td></tr>
+              <tr><td>Notification access</td><td>Auto-Logger: suggests draft transactions from banking and UPI alerts (see section 5)</td><td>Optional, off by default</td></tr>
+              <tr><td>Biometric</td><td>Unlocking the App with fingerprint or face when you enable App Lock</td><td>Optional</td></tr>
+              <tr><td>Run at startup</td><td>Restoring your scheduled bill reminders after the phone restarts</td><td>Automatic</td></tr>
+              <tr><td>Vibrate</td><td>Haptic feedback</td><td>Automatic</td></tr>
+              <tr><td>Google Play Billing</td><td>Buying and restoring SpendWise Pro</td><td>Only for purchases</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="auto-logger">5. Auto-Logger (notification access)</h2>
+        <p>Auto-Logger is an <strong>optional, opt-in</strong> feature that is <strong>off by default</strong>. If you turn it on in Settings and grant Android notification access:</p>
+        <ul>
+          <li>The App reads the text of incoming notifications <strong>only to detect transaction alerts</strong> from banking, card and UPI apps (for example, &ldquo;INR 450 debited&rdquo;).</li>
+          <li>Notifications from messaging and social apps are ignored, and one-time passwords (OTPs) and promotional messages are discarded.</li>
+          <li>A detected alert becomes a <strong>draft</strong> that you review, edit, save or dismiss. Nothing is recorded without your confirmation.</li>
+          <li>Drafts are kept <strong>only on your device</strong> (at most 25 pending at a time) and are <strong>never uploaded</strong> or shared with us, advertisers or anyone else.</li>
+          <li>You can turn Auto-Logger off in the App, or revoke notification access in Android Settings, at any time. Pending drafts can be cleared from the App.</li>
         </ul>
 
-        <h2>3. Optional Device Permissions</h2>
+        <h2 id="ads">6. Advertising and your choices</h2>
+        <p>The free version of SpendWise is supported by ads served by Google AdMob. Ads appear as banners on some screens and occasionally as full-screen ads, which are limited in number. Ads are never shown on the lock screen, while you are entering a transaction, or after you export or back up your data. Rewarded ads are shown <strong>only when you choose</strong> to watch one (for example, to unlock extra receipt scans for 24 hours).</p>
         <ul>
-          <li><strong>Biometric Authentication:</strong> Used locally via Android/iOS system APIs only if you enable Biometric Lock in Settings.</li>
-          <li><strong>Photos / Gallery:</strong> Used only when you choose to attach a receipt image to a transaction.</li>
+          <li><strong>Consent:</strong> if you are in the European Economic Area, the UK, Switzerland or another region where consent is required, the App shows Google&rsquo;s consent form before any ad is requested. You can change your choice at any time in <strong>Settings &rarr; Ad privacy</strong> in the App (this option appears in regions where consent is required).</li>
+          <li><strong>Personalised ads:</strong> you can limit ad personalisation or delete your advertising ID in <strong>Android Settings &rarr; Google &rarr; Ads</strong> (or <strong>Settings &rarr; Privacy &rarr; Ads</strong>, depending on your device). You can also visit <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google My Ad Center</a>.</li>
+          <li><strong>Remove ads:</strong> a SpendWise Pro subscription removes all ads, and the App stops requesting them.</li>
         </ul>
 
-        <h2>4. Exports &amp; User Control</h2>
-        <p>You remain in full control of your data. You may export CSV or JSON backups locally or delete your app data anytime from your device.</p>
+        <h2 id="not-collected">7. What we do not do</h2>
+        <ul>
+          <li>We do <strong>not</strong> require an account, email address or phone number.</li>
+          <li>We do <strong>not</strong> upload, store or have access to your financial records on any server.</li>
+          <li>We do <strong>not</strong> sell, rent or trade your personal information.</li>
+          <li>We do <strong>not</strong> read SMS messages, contacts, call logs or precise location.</li>
+          <li>We do <strong>not</strong> use separate analytics or crash-reporting services.</li>
+          <li>We do <strong>not</strong> use your financial data for advertising.</li>
+        </ul>
 
-        <h2>5. Contact</h2>
-        <p>For privacy questions, contact <a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a>.</p>
+        <h2 id="retention">8. Data retention and deletion</h2>
+        <ul>
+          <li><strong>On-device data</strong> is kept until you delete it. You can delete individual entries in the App, or permanently delete everything by going to <strong>Android Settings &rarr; Apps &rarr; SpendWise &rarr; Storage &rarr; Clear data</strong>, or by uninstalling the App.</li>
+          <li><strong>We hold no copy of your data</strong>, so there is nothing on our side to delete. Files you exported or backed up yourself must be deleted from wherever you saved them.</li>
+          <li><strong>Data collected by Google services</strong> (such as AdMob or Google Play) is kept and deleted according to <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener">Google&rsquo;s retention policies</a>. Resetting or deleting your advertising ID breaks the link to past ad activity.</li>
+          <li>If you have any questions about deletion, <a href="contact.html">contact us</a> and we will help.</li>
+        </ul>
+
+        <h2 id="security">9. Security</h2>
+        <p>Your data is kept in the App&rsquo;s private storage, which other apps cannot read. You can protect the App with a PIN or biometric lock, and the PIN and subscription status are kept in Android&rsquo;s encrypted secure storage. Android&rsquo;s automatic cloud backup is turned off for SpendWise so your financial data is not copied off your device without your action. All network traffic used by the App&rsquo;s services is encrypted (HTTPS). No method of storage is perfectly secure, so please keep your phone and any backup files protected.</p>
+
+        <h2 id="children">10. Children</h2>
+        <p>SpendWise is a personal finance tool intended for adults. It is <strong>not directed at children under 13</strong> (or the minimum age required in your country), and we do not knowingly allow children to use it. If you believe a child is using the App, please contact us.</p>
+
+        <h2 id="rights">11. Your rights</h2>
+        <p>Depending on where you live, laws such as the EU/UK General Data Protection Regulation (GDPR), India&rsquo;s Digital Personal Data Protection Act, 2023, and the California Consumer Privacy Act (CCPA) may give you rights to access, correct, delete or move your personal data, to withdraw consent, and to object to certain processing.</p>
+        <ul>
+          <li>Because your financial data stays on your device, you can view, edit, export and delete it directly in the App at any time.</li>
+          <li>You can withdraw ad consent in <strong>Settings &rarr; Ad privacy</strong>.</li>
+          <li>For data held by Google services, use your <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">Google Account privacy controls</a>.</li>
+          <li>For any other request or complaint, <a href="contact.html">contact us</a>. We reply within 30 days. You also have the right to complain to your local data protection authority.</li>
+        </ul>
+        <p>We act as the provider of the App. For processing performed by Google AdMob, Google acts as an independent controller or processor as described in its own terms.</p>
+
+        <h2 id="changes">12. Changes to this policy</h2>
+        <p>We may update this policy when the App changes or when the law requires it. The &ldquo;Last updated&rdquo; date at the top will change, and significant changes will be announced in the App or in the Google Play release notes. Continuing to use the App after an update means you accept the revised policy.</p>
+
+        <h2 id="contact">13. Contact us</h2>
+        <p>For privacy questions or requests, email <a href="mailto:appdev.varun@gmail.com?subject=SpendWise%20privacy%20request">appdev.varun@gmail.com</a> or visit our <a href="contact.html">Contact page</a>.</p>
       </article>
     </div>
   </main>
+
+  <footer class="site-footer legal-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 SpendWise. All rights reserved.</span>
+        <span class="legal-footer-links"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a> &middot; <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
 
   <script src="js/main.js"></script>
 </body>
