@@ -8,6 +8,7 @@ void main() {
     'index.html',
     'privacy-policy.html',
     'terms-of-service.html',
+    'contact.html',
   ];
 
   var totalErrors = 0;
@@ -36,7 +37,12 @@ void main() {
       'h4',
       'p',
       'ul',
+      'ol',
       'li',
+      'table',
+      'tr',
+      'td',
+      'th',
       'span',
       'button',
       'a',

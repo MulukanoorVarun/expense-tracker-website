@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Support — SpendWise</title>
+  <meta name="description" content="Contact SpendWise support for help with the app, subscriptions, refunds, privacy requests and data deletion.">
+  <link rel="canonical" href="https://mulukanoorvarun.github.io/expense-tracker-website/contact.html">
+  <link rel="icon" type="image/png" href="assets/logos/app_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('spendwise_theme');
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logos/app_icon.png" alt="SpendWise Logo" class="brand-icon">
+        <span>SpendWise</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrapper">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Contact &amp; Support</h1>
+        <p class="legal-meta">We read every message. Typical reply time: within 2 business days.</p>
+
+        <div class="contact-primary">
+          <p class="contact-label">Email support</p>
+          <a class="contact-email" href="mailto:appdev.varun@gmail.com?subject=SpendWise%20support">appdev.varun@gmail.com</a>
+          <p class="contact-hint">To help us answer faster, please include your phone model, Android version, the SpendWise version (shown under <strong>Settings &rarr; About</strong>) and a short description or screenshot of the issue. <strong>Never send your PIN, card numbers or bank passwords.</strong></p>
+        </div>
+
+        <h2>What can we help with?</h2>
+        <div class="contact-grid">
+          <div class="contact-tile">
+            <h3>App help &amp; bug reports</h3>
+            <p>Something not working, a feature question or an idea for SpendWise.</p>
+            <a href="mailto:appdev.varun@gmail.com?subject=SpendWise%20support">Email support</a>
+          </div>
+          <div class="contact-tile">
+            <h3>Subscriptions &amp; refunds</h3>
+            <p>Manage or cancel SpendWise Pro in <strong>Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>. Refunds are handled under the Google Play refund policy.</p>
+            <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Request a Google Play refund</a>
+          </div>
+          <div class="contact-tile">
+            <h3>Privacy requests</h3>
+            <p>Questions about your data or your rights. We reply within 30 days.</p>
+            <a href="mailto:appdev.varun@gmail.com?subject=SpendWise%20privacy%20request">Send a privacy request</a>
+          </div>
+          <div class="contact-tile">
+            <h3>Ad choices</h3>
+            <p>Change ad consent in <strong>SpendWise &rarr; Settings &rarr; Ad privacy</strong>, or manage your advertising ID in Android Settings.</p>
+            <a href="privacy-policy.html#ads">How ads work in SpendWise</a>
+          </div>
+        </div>
+
+        <h2 id="delete-data">How to delete your data</h2>
+        <p>SpendWise has no accounts and keeps your financial data only on your phone. We do not hold a copy, so you can delete everything yourself at any time:</p>
+        <ol>
+          <li><strong>Delete specific entries:</strong> open the transaction, budget, goal, bill or account in the App and delete it.</li>
+          <li><strong>Delete everything:</strong> go to <strong>Android Settings &rarr; Apps &rarr; SpendWise &rarr; Storage &rarr; Clear storage / Clear data</strong>, or uninstall the App. This permanently removes all SpendWise data from the device.</li>
+          <li><strong>Backup or export files</strong> you created are stored where you saved them (for example, Downloads or Google Drive). Delete them there.</li>
+          <li><strong>Advertising data:</strong> delete or reset your advertising ID in <strong>Android Settings &rarr; Google &rarr; Ads</strong>. Google&rsquo;s data is managed in your <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">Google Account</a>.</li>
+        </ol>
+        <p>If you need help with any of these steps, <a href="mailto:appdev.varun@gmail.com?subject=SpendWise%20data%20deletion">email us</a>.</p>
+
+        <h2>Quick answers</h2>
+        <ul>
+          <li><strong>I changed phones. How do I move my data?</strong> On the old phone, open <strong>Backup &rarr; Save backup file</strong>. On the new phone, install SpendWise and open <strong>Backup &rarr; Restore from backup</strong>.</li>
+          <li><strong>I paid for Pro but still see ads.</strong> Make sure you are signed in to the same Google account, then tap <strong>Restore</strong> on the SpendWise Pro screen.</li>
+          <li><strong>Reminders don&rsquo;t arrive.</strong> Allow notifications for SpendWise and turn off battery optimisation for the App in Android Settings.</li>
+        </ul>
+
+        <h2>Developer</h2>
+        <p>SpendWise is an independent app made in India.<br>
+          Email: <a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a><br>
+          Website: <a href="https://mulukanoorvarun.github.io/expense-tracker-website/">mulukanoorvarun.github.io/expense-tracker-website</a></p>
+        <p>See also our <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-of-service.html">Terms and Conditions</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer legal-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 SpendWise. All rights reserved.</span>
+        <span class="legal-footer-links"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a> &middot; <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
